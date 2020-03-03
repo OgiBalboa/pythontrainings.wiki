@@ -104,6 +104,6 @@ Yes ! You split file names with "," character. 5th line will be our admin info .
             self.download("Update" + "/" + fname,pf.main+"/"+elm) #We need to create folder named "Update" on firebase storage and upload our new version file to this folder. and dont forget to upload version.txt to Info folder on storage.
         return "Completed"
 ```
-Here is the [full code](https://github.com/OgiBalboa/pythontrainings/blob/master/Firebase/firebase.py)
-Credits:
-Special thanks to Eric for his [tutorial video](https://www.youtube.com/watch?v=I1eskLk0exg) about Firebase
+* Here is the [full code](https://github.com/OgiBalboa/pythontrainings/blob/master/Firebase/firebase.py)
+* #Credits:
+* Special thanks to Eric for his [tutorial video](https://www.youtube.com/watch?v=I1eskLk0exg) about Firebase
