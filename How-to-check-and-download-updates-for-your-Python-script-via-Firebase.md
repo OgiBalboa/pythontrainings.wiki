@@ -105,5 +105,5 @@ Yes ! You split file names with "," character. 5th line will be our admin info .
         return "Completed"
 ```
 * Here is the [full code](https://github.com/OgiBalboa/pythontrainings/blob/master/Firebase/firebase.py)
-* _Credits_
+* __Credits__
 * Special thanks to Eric for his [tutorial video](https://www.youtube.com/watch?v=I1eskLk0exg) about Firebase
