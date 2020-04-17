@@ -1,11 +1,11 @@
-[TR]
-Virtualenv modülünde yapılan güncelleme sonrası buildozer'iniz düzgün çalışmıyorsa aşağıdaki script size yardımcı olabilir.
+## [TR]
+* Virtualenv modülünde yapılan güncelleme sonrası buildozer'iniz düzgün çalışmıyorsa aşağıdaki script size yardımcı olabilir.
 Buradaki sorun buildozerin venv'i güncellemek için sildikten sonra yükleyememesi bu sebeple deploy başladığından 5 saniye sonra el ile virtualenv kurulumu yapıyoruz.
 
 ***
 
-[EN]
-If your buildozer doesnt work properly after upgrading venv the script below can help your fixing your problem.
+## [EN]
+* If your buildozer doesnt work properly after upgrading venv the script below can help your fixing your problem.
 The problem is, buildozer cant install venv after deleting it for upgrade. Because of this, we install venv manually 5 secs later from start of the deploy. 
 
 ```python
