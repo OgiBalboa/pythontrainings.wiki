@@ -4,6 +4,10 @@ Bazı modülleriniz yeni Python versiyonları ile uyumlu olmayabilir. Veyahut, y
 ````
 sudo update-alternatives --config python
 ````
+Eğer bu kod ile yüklediğiniz python versiyonunu bulamazsanız aşağıdaki kodu deneyin( x yerine versiyon numarasını giriniz.)
+````
+alias python='/usr/bin/python3.x'
+````
 
 ***
 
@@ -13,6 +17,11 @@ Too easy, use the codes below to select version of Python.
 ````
 sudo update-alternatives --config python
 ````
+If above code deosnt work for you, you can try this :
+````
+alias python='/usr/bin/python3.x'
+````
+
 
 ***
 [Credit](https://stackoverflow.com/questions/43062608/how-to-update-alternatives-to-python-3-without-breaking-apt)
